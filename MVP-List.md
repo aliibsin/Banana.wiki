@@ -1,4 +1,4 @@
-Banana is a collaborative project/task management website that allows users to keep track of projects and tasks.
+Banana is a collaborative project/task management website.
 
 # Key Features
 
