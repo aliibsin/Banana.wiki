@@ -1,6 +1,6 @@
 # PostgreSQL Database Schema
 
-## users
+## `users`
 
 | **column_name**   | **data_type** |**details**                     |
 |-------------------|---------------|--------------------------------|
@@ -16,7 +16,7 @@
 | updated_at        | datetime      | not null                       |
 
 
-## teams
+## `teams`
 
 |  **column_name**  | **data_type** |**details**                     |
 |-------------------|---------------|--------------------------------|
@@ -30,7 +30,7 @@
 * `creator_id` is a foreign key that references the `users` table
 
 
-## projects
+## `projects`
 
 | **column_name** | **data_type** |**details**                     |
 |-----------------|---------------|--------------------------------|
@@ -46,7 +46,7 @@
 * `creator_id` is an optional foreign key that references the `users` table
 
 
-## tasks
+## `tasks`
 
 | **column_name** | **data_type** |**details**                     |
 |-----------------|---------------|--------------------------------|
@@ -65,7 +65,7 @@
 * `project_id` is an optional foreign key that references the `projects` table
 
 
-## users_teams
+## `users_teams`
 
 | **column name** | **data type** |**details**                     |
 |-----------------|---------------|--------------------------------|
@@ -77,7 +77,7 @@
 * `team_id` is a foreign key that references the `teams` table
 
 
-## users_tasks
+## `users_tasks`
 
 | **column name** | **data type** |**details**                     |
 |-----------------|---------------|--------------------------------|
@@ -89,7 +89,7 @@
 * `task_id` is a foreign key that references the `tasks` table
 
 
-## users_projects
+## `users_projects`
 
 | **column name** | **data type** |**details**                     |
 |-----------------|---------------|--------------------------------|
