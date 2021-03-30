@@ -1,3 +1,5 @@
+Banana is an Asana clone developed by Ali Ibsin. You can access a live version of Banana here.
+
 # Key Features
 
 ### Hosting on Heroku (4/6/2021)
