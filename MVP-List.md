@@ -1,4 +1,4 @@
-Banana is an Asana clone developed by Ali Ibsin. You can access a live version of Banana here.
+Banana is a collaborative project/task management website that allows users to keep track of projects and tasks.
 
 # Key Features
 
