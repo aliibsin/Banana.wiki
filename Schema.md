@@ -1,6 +1,6 @@
 ## PostgreSQL Database Schema
 
-### users
+## users
 
 | **column_name**   | **data_type** |           **details**          |
 |-------------------|---------------|--------------------------------|
