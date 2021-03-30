@@ -43,3 +43,4 @@
 | updated_at      | datetime      | not null                       |
 
 * `team_id` is a foreign key that references the `teams` table
+* `creator_id` is a foreign key that references the `users` table
