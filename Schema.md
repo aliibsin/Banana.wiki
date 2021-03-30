@@ -12,3 +12,6 @@
 | `role`            | string        |                           |
 | `pronouns`        | string        |                           |
 | `about_me`        | text          |                           |
+
+### teams
+
