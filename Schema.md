@@ -1,1 +1,1 @@
-This is the schema
+*This is the schema*
