@@ -9,7 +9,7 @@
 * Users cannot use any function aside from sign up and sign in without being signed in
 
 ### User Profile (4/8/2021)
-* Logged in users can add their own role, department/team, pronouns, about me
+* Logged in users can add their own role, pronouns, about me
 * Logged in users can change their name, password
 
 ### Teams (4/10/2021)
