@@ -1,13 +1,13 @@
-This is the MVP list
+# KEY FEATURES
 
-Projects
+## Projects
 
-Tasks
+## Tasks
 
-Teams
+## Teams
 
-Profile for each user
+## Profile for each user
 
-Bonus: Calendar
+## Bonus: Calendar
 
-Bonus: Comments on tasks
+## Bonus: Comments on tasks
