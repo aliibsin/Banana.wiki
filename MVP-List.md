@@ -30,7 +30,8 @@ Banana is a collaborative project/task management website that allows users to k
 ### 6. Tasks (4/14/2021 - 2 days)
 * Logged in users can create tasks
 * Logged in users can assign tasks
-* Logged in users can see all of their own tasks and the projects the tasks belong to
+* Logged in users can see all of their own tasks
+* Logged in users can see what project a task belongs to
 
 ### 7. Production README (4/15/2021 - 1 day)
 * Summary of project
