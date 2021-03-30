@@ -67,7 +67,7 @@
 
 ## `users_teams`
 
-| **column name**   | **data type** | **details**                    |
+| **column_name**   | **data_type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `user_id`         | integer       | not null, indexed, foreign key |
@@ -79,7 +79,7 @@
 
 ## `users_tasks`
 
-| **column name**   | **data type** | **details**                    |
+| **column_name**   | **data_type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `user_id`         | integer       | not null, indexed, foreign key |
@@ -91,7 +91,7 @@
 
 ## `users_projects`
 
-| **column name**   | **data type** | **details**                    |
+| **column_name**   | **data_type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `user_id`         | integer       | not null, indexed, foreign key |
