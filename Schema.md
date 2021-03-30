@@ -32,11 +32,14 @@
 
 ### projects
 
-| **column name**   | **data type** |           **details**          |
-|-------------------|---------------|--------------------------------|
-| id                | integer       | not null, primary key          |
-| name              | string        | not null, indexed              |
-| description       | text          |                                |
-| team_id           | integer       | not null, indexed, foreign key |
-| created_at        | datetime      | not null                       |
-| updated_at        | datetime      | not null                       |
+| **column name** | **data type** |           **details**          |
+|-----------------|---------------|:------------------------------:|
+| id              | integer       | not null, primary key          |
+| name            | string        | not null, indexed              |
+| description     | text          |                                |
+| creator_id      | integer       | not null, indexed, foreign key |
+| team_id         | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+* `team_id` is a foreign key that references the `teams` table
