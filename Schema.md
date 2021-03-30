@@ -38,12 +38,12 @@
 | name            | string        | not null, indexed              |
 | description     | text          |                                |
 | creator_id      | integer       | not null, indexed, foreign key |
-| team_id         | integer       | not null, indexed, foreign key |
+| team_id         | integer       | indexed, foreign key           |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
 * `team_id` is a foreign key that references the `teams` table
-* `creator_id` is a foreign key that references the `users` table
+* `creator_id` is an optional foreign key that references the `users` table
 
 
 ## tasks
