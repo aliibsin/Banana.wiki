@@ -2,7 +2,7 @@
 
 ### users
 
-| **column name**   | **data type** |           **details**          |
+| **column_name**   | **data_type** |           **details**          |
 |-------------------|---------------|--------------------------------|
 | id                | integer       | not null, primary key          |
 | username          | string        | not null, indexed, unique      |
@@ -18,7 +18,7 @@
 
 ### teams
 
-|  **column name**  | **data type** |           **details**          |
+|  **column_name**  | **data_type** |           **details**          |
 |-------------------|---------------|--------------------------------|
 | id                | integer       | not null, primary key          |
 | name              | string        | not null, indexed              |
@@ -32,7 +32,7 @@
 
 ### projects
 
-| **column name** | **data type** |           **details**          |
+| **column_name** | **data_type** |           **details**          |
 |-----------------|---------------|:------------------------------:|
 | id              | integer       | not null, primary key          |
 | name            | string        | not null, indexed              |
@@ -48,7 +48,7 @@
 
 ### tasks
 
-| **column name** | **data type** |           **details**          |
+| **column_name** | **data_type** |           **details**          |
 |-----------------|---------------|:------------------------------:|
 | id              | integer       | not null, primary key          |
 | name            | string        | not null, indexed              |
