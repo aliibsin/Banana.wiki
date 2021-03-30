@@ -1,5 +1,5 @@
 Welcome to the Banana wiki!
 
 ## Design Documentation
-* ### MVP List
-* ### Schema
+* MVP List
+* Schema
