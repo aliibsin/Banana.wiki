@@ -1,4 +1,4 @@
-# KEY FEATURES
+# Key Features
 
 ### Hosting on Heroku (4/6/2021)
 * Project hosted on Hiroku
