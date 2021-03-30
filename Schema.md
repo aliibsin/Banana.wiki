@@ -15,6 +15,7 @@
 | created_at        | datetime      | not null                  |
 | updated_at        | datetime      | not null                  |
 
+
 ### teams
 
 | **column name** | **data type** | **details**                    |
@@ -27,3 +28,15 @@
 | updated_at      | datetime      | not null                       |
 
 * `creator_id` is a foreign key that references the `users` table
+
+
+### projects
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| name            | string        | not null, indexed              |
+| description     | text          |                                |
+| team_id         | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
