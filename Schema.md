@@ -33,7 +33,7 @@
 ## projects
 
 | **column_name** | **data_type** |**details**                     |
-|-----------------|---------------|:------------------------------:|
+|-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
 | name            | string        | not null, indexed              |
 | description     | text          |                                |
@@ -49,7 +49,7 @@
 ## tasks
 
 | **column_name** | **data_type** |**details**                     |
-|-----------------|---------------|:------------------------------:|
+|-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
 | name            | string        | not null, indexed              |
 | description     | text          |                                |
@@ -68,7 +68,7 @@
 ## users_teams
 
 | **column name** | **data type** |**details**                     |
-|-----------------|---------------|:------------------------------:|
+|-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
 | team_id         | integer       | not null, indexed, foreign key |
@@ -80,7 +80,7 @@
 ## users_tasks
 
 | **column name** | **data type** |**details**                     |
-|-----------------|---------------|:------------------------------:|
+|-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
 | task_id         | integer       | not null, indexed, foreign key |
@@ -92,7 +92,7 @@
 ## users_projects
 
 | **column name** | **data type** |**details**                     |
-|-----------------|---------------|:------------------------------:|
+|-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
 | project_id      | integer       | not null, indexed, foreign key |
