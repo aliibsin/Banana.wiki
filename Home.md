@@ -1,5 +1,7 @@
 Welcome to the Banana wiki!
 
+Banana is an Asana clone developed by Ali Ibsin. You can access a live version of Banana here.
+
 ## Design Documentation
 * [MVP List](https://github.com/aliibsin/Banana/wiki/MVP-List)
 * [Schema](https://github.com/aliibsin/Banana/wiki/Schema)
