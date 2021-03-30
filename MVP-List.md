@@ -1,7 +1,7 @@
 # Key Features
 
 ### Hosting on Heroku (4/6/2021)
-* Project hosted on Hiroku
+* Project hosted on Heroku
 
 ### User Authentication (4/6/2021)
 * Users can sign up, sign in, and log out
