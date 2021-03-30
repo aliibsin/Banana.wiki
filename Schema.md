@@ -63,3 +63,39 @@
 
 * `creator_id` is a foreign key that references the `users` table
 * `project_id` is an optional foreign key that references the `projects` table
+
+
+## users_teams
+
+| **column name** | **data type** |           **details**          |
+|-----------------|---------------|:------------------------------:|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| team_id         | integer       | not null, indexed, foreign key |
+
+* `user_id` is a foreign key that references the `users` table
+* `team_id` is a foreign key that references the `teams` table
+
+
+## users_tasks
+
+| **column name** | **data type** |           **details**          |
+|-----------------|---------------|:------------------------------:|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| task_id         | integer       | not null, indexed, foreign key |
+
+* `user_id` is a foreign key that references the `users` table
+* `task_id` is a foreign key that references the `tasks` table
+
+
+## users_projects
+
+| **column name** | **data type** |           **details**          |
+|-----------------|---------------|:------------------------------:|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| project_id      | integer       | not null, indexed, foreign key |
+
+* `user_id` is a foreign key that references the `users` table
+* `project_id` is a foreign key that references the `projects` table
