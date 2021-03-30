@@ -1,4 +1,4 @@
-## PostgreSQL Database Schema
+# PostgreSQL Database Schema
 
 ## users
 
@@ -16,7 +16,7 @@
 | updated_at        | datetime      | not null                       |
 
 
-### teams
+## teams
 
 |  **column_name**  | **data_type** |           **details**          |
 |-------------------|---------------|--------------------------------|
@@ -30,7 +30,7 @@
 * `creator_id` is a foreign key that references the `users` table
 
 
-### projects
+## projects
 
 | **column_name** | **data_type** |           **details**          |
 |-----------------|---------------|:------------------------------:|
@@ -46,7 +46,7 @@
 * `creator_id` is a foreign key that references the `users` table
 
 
-### tasks
+## tasks
 
 | **column_name** | **data_type** |           **details**          |
 |-----------------|---------------|:------------------------------:|
