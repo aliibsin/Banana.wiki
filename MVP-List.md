@@ -7,18 +7,21 @@
 * Users can use a demo login to try the site
 * Users cannot use any function aside from sign up and sign in without being signed in
 
-### User Profile
-* Can add user photo, role, department/team, pronouns, about me
-* can change name, password
+### User Profile (4/8/2021)
+* Logged in users can add user photo, role, department/team, pronouns, about me
+* Logged in users can change name, password
 
-### Projects
+### Projects (4/10/2021)
+* Logged in users can create projects
+* Logged in users can edit projects details
+* Logged in users can see all projects they are working on
 
-### Tasks
+### Tasks (4/12/2021)
 
-### Teams
+### Teams (4/14/2021)
 
 ### Bonus: Calendar
 
 ### Bonus: Comments on tasks
 
-### Production README
+### Production README (4/15/2021)
