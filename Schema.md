@@ -12,16 +12,18 @@
 | role              | string        |                           |
 | pronouns          | string        |                           |
 | about_me          | text          |                           |
+| created_at        | datetime      | not null                  |
+| updated_at        | datetime      | not null                  |
 
-### `teams`
+### teams
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `name`          | string        | not null, indexed              |
-| `description`   | text          |                                |
-| `creator_id`    | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| id              | integer       | not null, primary key          |
+| name            | string        | not null, indexed              |
+| description     | text          |                                |
+| creator_id      | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
 
 * `creator_id` is a foreign key that references the `users` table
