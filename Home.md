@@ -1,6 +1,6 @@
 Welcome to the Banana wiki!
 
-**# KEY FEATURES**
+** KEY FEATURES**
 
 Projects
 
