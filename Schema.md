@@ -1,17 +1,17 @@
 ## PostgreSQL Database Schema
 
-### `users`
+### users
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
-| `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
-| `email`           | string        | indexed, unique           |
-| `password_digest` | string        | not null                  |
-| `session_token`   | string        | not null, indexed, unique |
-| `role`            | string        |                           |
-| `pronouns`        | string        |                           |
-| `about_me`        | text          |                           |
+| id                | integer       | not null, primary key     |
+| username          | string        | not null, indexed, unique |
+| email             | string        | indexed, unique           |
+| password_digest   | string        | not null                  |
+| session_token     | string        | not null, indexed, unique |
+| role              | string        |                           |
+| pronouns          | string        |                           |
+| about_me          | text          |                           |
 
 ### `teams`
 
@@ -24,4 +24,4 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* `creator_id` is a foreign key that references `users`
+* `creator_id` is a foreign key that references the `users` table
