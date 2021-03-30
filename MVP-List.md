@@ -6,7 +6,7 @@
 
 ## Teams
 
-## Profile for each user
+## User Profile
 
 ## Bonus: Calendar
 
