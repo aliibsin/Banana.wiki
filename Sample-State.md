@@ -132,8 +132,8 @@
   },
 
   errors: {
-    signup: ["Username already taken", "Password must be at least 6 characters"],
-    signin: ["Incorrect username/password combination"],
+    signUp: ["Username already taken", "Password must be at least 6 characters"],
+    signIn: ["Incorrect username/password combination"],
     teamForm: ["Team must have a name"],
     projectForm: ["Project must have a name"],
     taskForm: ["Project must have a name"]
