@@ -51,6 +51,7 @@
         description: "",
         creatorId: 1
       },
+
       2: {
         id: 2,
         name: "Frontend Team",
@@ -68,6 +69,7 @@
         pronouns: "",
         aboutMe: ""
       },
+
       2: {
         id: 2,
         username: "ali-frontend",
@@ -132,7 +134,7 @@
   errors: {
     signup: ["Username already taken", "Password must be at least 6 characters"],
     signin: ["Incorrect username/password combination"],
-    teamForm: ["Team must have a name"]
+    teamForm: ["Team must have a name"],
     projectForm: ["Project must have a name"],
     taskForm: ["Project must have a name"]
   }
