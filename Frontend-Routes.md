@@ -1,10 +1,33 @@
 * `/`
   * Splash
-* `/signup`
+
+* `/signUp`
   * sessionForm
-* `/signin`
+
+* `/signIn`
   * sessionForm
+
 * `/home`
-  * userTaskList
-  * userProjectList
-  * userTeamList
+  * TopBar
+  * LeftSideBar
+  * NewProject
+  * UserTaskList
+    * TaskDetail
+  * UserProjectList
+  * UserTeamList
+
+* `/projects/new`
+
+* `/projects/:projectId`
+  * TopBar
+  * LeftSideBar
+  * ProjectTaskList
+    * TaskDetail
+  * ProjectDetail
+
+* `/teams/:teamId`
+  * TopBar
+  * LeftSideBar
+  * TeamDetail
+
+* `/userProfile`
