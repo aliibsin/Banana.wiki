@@ -1,1 +1,10 @@
-_Under Construction . . ._
+* `/`
+  * Splash
+* `/signup`
+  * sessionForm
+* `/signin`
+  * sessionForm
+* `/home`
+  * userTaskList
+  * userProjectList
+  * userTeamList
