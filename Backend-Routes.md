@@ -32,3 +32,9 @@
  * `GET /api/teams` - show all teams for a user
  * `PATCH /api/teams/:id` - edit team details
  * `DELETE /api/teams/:id` - delete team
+
+### `sections`
+ * `POST /api/sections` - create new section
+ * `GET /api/sections` - show all sections for a project
+ * `PATCH /api/sections/:id` - edit section name
+ * `DELETE /api/sections/:id` - delete section
