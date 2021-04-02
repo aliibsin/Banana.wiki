@@ -29,7 +29,8 @@
         priority: null,
         done: false,
         creatorId: 1,
-        projectId: 1
+        projectId: 1,
+        sectionID: 1
       },
 
       2: {
@@ -40,7 +41,8 @@
         priority: null,
         done: false,
         creatorId: 1,
-        projectId: 1
+        projectId: 1,
+        sectionID: null
       }
     },
 
@@ -77,6 +79,14 @@
         role: "frontend-developer",
         pronouns: "",
         aboutMe: ""
+      }
+    },
+
+    sections: {
+      1: {
+        id: 1,
+        name: "Todo",
+        projectId: 1
       }
     },
 
