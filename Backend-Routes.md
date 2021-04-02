@@ -1,1 +1,30 @@
-_Under Construction . . ._
+# Backend Routes
+## HTML
+ * `GET /` `StaticPagesController#root` - landing
+
+## API Endpoints
+### `users`
+ * `POST /api/users` - signUp
+ * `GET /api/users/:user_id` - userProfile 
+
+### `session`
+ * `POST /api/session` - signIn
+ * `DELETE /api/session` - signOut
+
+### `projects`
+ * `POST /api/projects` - create new project
+ * `GET /api/projects/:id` - show project details
+ * `PATCH /api/projects/:id` - edit project details
+ * `DELETE /api/projects/:id` - delete project
+
+### `tasks`
+ * `POST /api/tasks` - create new task
+ * `GET /api/tasks/:id` - show task details
+ * `PATCH /api/tasks/:id` - edit task
+ * `DELETE /api/tasks/:id`  - delete task
+
+### `teams`
+ * `POST /api/teams` - create new team
+ * `GET /api/teams/:team_id` - show team details
+ * `PATCH /api/teams/:id` - edit team details
+ * `DELETE /api/teams/:id` - delete team
