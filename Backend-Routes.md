@@ -4,8 +4,9 @@
 
 ## API Endpoints
 ### `users`
- * `POST /api/users` - signUp
- * `GET /api/users/:user_id` - userProfile 
+ * `POST /api/users` - sign up
+ * `GET /api/users/:id` - user profile 
+ * `PATCH /api/users/:id` - edit user details
 
 ### `session`
  * `POST /api/session` - signIn
