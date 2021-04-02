@@ -21,9 +21,11 @@
 * `/projects/:projectId`
   * TopBar
   * LeftSideBar
-  * ProjectTaskList
-    * TaskDetail
   * ProjectDetail
+  * TaskListView
+    * TaskDetail
+  * TaskBoardView
+    * TaskDetail
 
 * `/teams/:teamId`
   * TopBar
