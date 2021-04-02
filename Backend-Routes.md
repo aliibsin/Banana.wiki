@@ -26,6 +26,6 @@
 
 ### `teams`
  * `POST /api/teams` - create new team
- * `GET /api/teams/:team_id` - show team details
+ * `GET /api/teams/:id` - show team details
  * `PATCH /api/teams/:id` - edit team details
  * `DELETE /api/teams/:id` - delete team
