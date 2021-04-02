@@ -9,8 +9,8 @@
  * `PATCH /api/users/:id` - edit user details
 
 ### `session`
- * `POST /api/session` - signIn
- * `DELETE /api/session` - signOut
+ * `POST /api/session` - sign in
+ * `DELETE /api/session` - sign out
 
 ### `projects`
  * `POST /api/projects` - create new project
