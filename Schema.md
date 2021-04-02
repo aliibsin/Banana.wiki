@@ -58,11 +58,26 @@
 | `done`            | boolean       | not null                       |
 | `creator_id`      | integer       | not null, indexed, foreign key |
 | `project_id`      | integer       | indexed, foreign key           |
+| `section_id`      | integer       | indexed, foreign key           |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
 * `creator_id` is a foreign key that references the `users` table
 * `project_id` is an optional foreign key that references the `projects` table
+* `section_id` is an optional foreign key that references the `sections` table
+
+
+## `sections`
+
+| **column_name**   | **data_type** | **details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | integer       | not null, primary key          |
+| `name`            | string        | not null, indexed              |
+| `project_id`      | integer       | not null, indexed, foreign key |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
+
+* `project_id` is a foreign key that references the `projects` table
 
 
 ## `users_teams`
