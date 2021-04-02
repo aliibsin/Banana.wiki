@@ -15,6 +15,7 @@
 ### `projects`
  * `POST /api/projects` - create new project
  * `GET /api/projects/:id` - show project details
+ * `GET /api/projects` - show all project
  * `PATCH /api/projects/:id` - edit project details
  * `DELETE /api/projects/:id` - delete project
 
